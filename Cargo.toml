@@ -1,0 +1,8 @@
+[package]
+name = "leonida-pathfinder"
+version = "1.0.0"
+edition = "2021"
+description = "Deterministic A* navigation for grid-based open-world prototypes"
+license = "MIT"
+
+[dependencies]
